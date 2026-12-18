@@ -1,0 +1,17 @@
+{
+  "name": "dvo-cdn-media-image-optimization",
+  "displayName": "Automated Edge Image Resizing, AVIF/WebP, and CDN Cache Keys (Tối ưu ảnh tự động tại Edge với AVIF/WebP và CDN Cache Key)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-cdn-media-image-optimization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Edge Image Resizing, AVIF/WebP, and CDN Cache Keys | Tối ưu ảnh tự động tại Edge với AVIF/WebP và CDN Cache Key - Triển khai co giãn kích thước ảnh responsive tự động",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-cdn-media-image-optimization (Tối ưu ảnh tự động tại Edge với AVIF/WebP và CDN Cache Key) to my current task",
+    "Validate inputs and checklist for dvo-cdn-media-image-optimization"
+  ]
+}
